@@ -1,0 +1,6 @@
+URL_Length,Have_At_Symbol,Prefix_Suffix,HTTPS_in_domain,Subdomain_Count,Result
+54,0,1,1,2,1
+23,0,0,0,1,0
+66,1,1,0,3,1
+45,0,0,1,2,0
+78,1,1,1,3,1
